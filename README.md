@@ -1,0 +1,3 @@
+Hi. this is a simple calculator made by a 13 year old begginner coder...
+
+i cant receive any money because i am a minor. but if you really like to donate. donate on my roblox profile. "Neelbaraiyapp". Thanks!
